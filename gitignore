@@ -17,6 +17,7 @@
 .env
 *.env
 .env.*
+.idea
 
 # Local configuration that shouldn't be shared
 *.local
